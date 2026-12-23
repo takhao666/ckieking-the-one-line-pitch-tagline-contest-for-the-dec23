@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = 'Post the bounty: my agent reads the fine print, builds the thing, proves it works, and pockets the prize.'
+LINE = 'You post the bounty; my agent reads the fine print, builds it, proves it, and comes back with the prize.'
 LIMIT = 160
 
 
